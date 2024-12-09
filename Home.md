@@ -1,3 +1,5 @@
+### Commit Convention
+
 | **Type**      | **Description**                                         |
 |---------------|---------------------------------------------------------|
 | Feat:         | 새로운 기능 추가                                         |
@@ -15,4 +17,15 @@
 | Remove:       | 파일을 삭제하는 작업만 수행하는 경우                    |
 | Merge:        | Pull 과정 중 현재 commit과 자동 병합이 일어날 때        |
 | Build:        | 새로운 라이브러리 혹은 패키 추가                        |
+
+```
+[scope]: [title]
+
+- body description
+- body description
+
+[footer] #[issue number]
+```
+
+![image](https://github.com/user-attachments/assets/69fc4c60-7abb-4408-982d-544ec399085a)
 
